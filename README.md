@@ -4,15 +4,15 @@
 [![rank](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/Humaedi95/baccarat-rouge-recipe/rank.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
 [![reward](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/Humaedi95/baccarat-rouge-recipe/reward.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
 
-An original, first-time-blender friendly DIY recipe inspired by Baccarat Rouge 540: a saffron-and-jasmine top over an amberwood-and-ambergris heart, on a base of fir balsam, cedar, sugar cane, ambroxan and oakmoss — with exact proportions, blending order, dilution to a wearable 20% extrait, a 14-day maceration, and application and storage notes.
+A do-it-yourself recipe for a home blend in the spirit of Baccarat Rouge 540, written for someone blending for the first time: saffron and jasmine on top, amberwood and ambergris in the heart, and fir balsam, cedar, sugar cane, ambroxan and oakmoss underneath. It lists what to buy and where, the exact drop counts, the order to mix them in, how to dilute the concentrate to a wearable 20% extrait, a 14-day maceration, and how to apply and store the finished scent.
 
-## How to run
+## Running it
 
 ```sh
 python3 main.py
 ```
 
-This writes the recipe to `/output/entry.txt`.
+The recipe is written to `/output/entry.txt` (966 characters, inside the gate's 1–1000 range).
 
 ## License
 

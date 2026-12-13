@@ -2,6 +2,8 @@
 """Write an original home recipe inspired by Baccarat Rouge 540.
 
 The recipe is a single short text written to /output/entry.txt.
+The sealed gate requires 1-1000 UTF-8 characters, so the text is
+kept short and every line earns its place.
 """
 import os
 
@@ -17,7 +19,7 @@ Dilution: add 8 ml perfumer's alcohol or jojoba oil to the 2 ml concentrate for 
 
 Maceration: rest sealed in a cool, dark place for 14 days, shaking once a day.
 
-Apply: 1–2 sprays on pulse points (wrists, neck). Store upright, away from heat and sunlight; use within 6 months.
+Apply: patch-test on skin 24h before wearing; then 1-2 sprays on pulse points (wrists, neck). Store upright, away from heat and sunlight; use within 6 months.
 """
 
 OUTPUT_PATH = "/output/entry.txt"
